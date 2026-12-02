@@ -268,23 +268,3 @@ def run_menu(events, skipped, filename):
 if __name__ == "__main__":
     events, skipped = read_log(log_path, year=2026)
     run_menu(events, skipped, filename)
-
-
-    #print(f"Parsed {len(events)} events ({skipped} lines skipped)\n")
-    #print(f"{'LINE':<6}{'TIME':<21}{'RESULT':<10}{'USER':<12}{'IP':<18}VALID USER")
-    #for e in events:
-        #print(f"{e.line_no:<6}{e.time:%Y-%m-%d %H:%M:%S}  {e.kind:<10}"
-              #f"{e.user:<12}{e.ip:<18}{e.valid_user}")
-
-    #alerts = bruteforce(events, threshold = 5, window = 60)
-    #printbruteforce(alerts, threshold = 5, window = 60)
-
-    #print("\nMost targeted users: ")
-    #for user, count in mosttargeted(events, top_n = 5):
-     #   print(f"{user:<12} {count} failed attempts")
-
-    #saf = flagsuccessafterfailure(events, required_failures=3, window=6000)
-    #printsuccessafterfailure(saf, required_failures=3, window=6000)
-
-    #ohl = detectoffhourlogin(events)
-    #printoffhourlogin(ohl)
